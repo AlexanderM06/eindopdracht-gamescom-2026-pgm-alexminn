@@ -1,0 +1,112 @@
+nav, div {
+    font-family: "Source Code Pro", monospace;
+}
+
+body {
+    background-color: rgb(30, 30, 56 );
+}
+
+header {
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    background-color: black;
+}
+
+header img {
+    filter: brightness(0) invert(1);
+    width: 10%;
+}
+
+nav {
+    text-align: right;
+}
+
+a {
+    padding: 0.5rem;
+    color: white;
+    text-decoration: none;
+}
+
+.countdown {
+    color: white;
+    background-color: rgb(30, 30, 30);
+    text-align: center;
+    font-size: 3rem;
+    padding: 2rem;
+    font-weight: 700;
+}
+
+li {
+    list-style: none;
+}
+
+.modalFlex {
+    display: flex;
+    padding: 2rem;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.card {
+    border-radius: 0.75rem;
+    background-color: black;
+    color: white;
+    width: 30%;
+    padding: 2rem;
+    transition: all .25s ease;
+}
+
+.card:hover {
+    transition: all .25s ease;
+    width: 35%;
+}
+
+.card img {
+    width: 100%;
+    height: 75%;
+    object-fit: cover;
+}
+
+.modal{
+    align-items: right;
+    border-radius: 0.75rem;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1);
+    order: 2;
+    transition: all .25s ease;
+    padding: 2rem;
+}
+
+.modal p {
+    padding-top:1rem ;
+}
+
+.modal button {
+    margin: 2rem 0;
+}
+
+.modal a {
+    color: black;
+}
+
+.modal img {
+    border-top-right-radius: .75rem;
+    border-top-left-radius: .75rem;
+    width: 100%;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(.98);
+    left: 100%;
+}
